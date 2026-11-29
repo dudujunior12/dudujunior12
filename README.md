@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="eduardo.jpg" width="180" alt="Eduardo Junior" />
+  <img height="300" src="https://i.pinimg.com/originals/1e/a8/0e/1ea80e7cea0d429146580c7e91c5b944.gif"  />
 </div>
 
 ###
