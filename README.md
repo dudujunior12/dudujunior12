@@ -22,5 +22,3 @@ Today I work on internal tools, integrations between security platforms, and log
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,ts,postgres,rabbitmq,docker" alt="Python, Django, FastAPI, React, TypeScript, PostgreSQL, RabbitMQ, Docker" />
 </p>
-
-<br>
