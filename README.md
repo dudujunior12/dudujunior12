@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img alt="Eduardo Junior, Full Stack Software Engineer in São Paulo, Brazil" src="assets/header-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Eduardo Junior, Full Stack Software Engineer in São Paulo, Brazil" src="assets/banner-light.png">
 </picture>
 
 <p align="center">
