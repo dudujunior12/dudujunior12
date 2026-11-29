@@ -1,35 +1,30 @@
-# Eduardo Junior
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Eduardo Junior, Full Stack Software Engineer in São Paulo, Brazil" src="assets/banner-light.png">
+</picture>
 
-**Full Stack Software Engineer** in São Paulo, Brazil.
+<p align="center">
+  <a href="https://eduardojunior.vercel.app"><b>Portfolio</b></a>
+  &emsp;
+  <a href="https://www.linkedin.com/in/eduardo-dos-santos-virgilio-junior/">LinkedIn</a>
+  &emsp;
+  <a href="mailto:eduardovirgilio12310@gmail.com">Email</a>
+</p>
+
+<br>
 
 I build web applications, REST APIs and integrations with Python, Django and React, plus the async processing, CI/CD and monitoring that keep them running.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-eduardojunior.vercel.app-2142d9?style=flat-square&logo=vercel&logoColor=white)](https://eduardojunior.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo_Junior-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-dos-santos-virgilio-junior/)
-[![Email](https://img.shields.io/badge/Email-eduardovirgilio12310%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardovirgilio12310@gmail.com)
+Today I work on internal tools, integrations between security platforms, and logging and monitoring infrastructure.
 
-### What I work on
+<br>
 
-- Integrations between security platforms and internal systems
-- Background processing with queues and workers
-- Internal tools and operational dashboards
-- Logging and monitoring infrastructure
-
-### Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,ts,tailwind,postgres,redis,rabbitmq,docker,kubernetes,githubactions,linux,grafana,prometheus&perline=15" alt="Python, Django, FastAPI, React, TypeScript, Tailwind CSS, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Linux, Grafana, Prometheus" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,ts,postgres,rabbitmq,docker" alt="Python, Django, FastAPI, React, TypeScript, PostgreSQL, RabbitMQ, Docker" />
 </p>
 
-| Layer | Tools |
-| --- | --- |
-| Interface | React, TypeScript, Tailwind CSS |
-| API | Python, Django, Django REST Framework, FastAPI |
-| Async | Celery, RabbitMQ, Redis |
-| Data | PostgreSQL, MySQL, MariaDB, Redis |
-| Infrastructure | Docker, Kubernetes, GitHub Actions, Linux, Prometheus, Grafana, OpenSearch, Zabbix |
+<br>
 
-### Featured
+**[Portfolio](https://eduardojunior.vercel.app)**: Next.js, React and TypeScript, in English and Portuguese. Shows how the systems I work on are layered and what happens when a part fails.
 
-- **[Portfolio](https://eduardojunior.vercel.app)**: my site, built with Next.js, React, TypeScript and Tailwind CSS, in English and Portuguese.
-- **[Tsurei](https://github.com/dudujunior12/tsurei)**: a manga library web app built with Django as my CS50W final project.
+**[Tsurei](https://github.com/dudujunior12/tsurei)**: Manga library web app built with Django: accounts, uploads, a chapter reader, bookmarks and search.
