@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="Eduardo Junior, Full Stack Software Engineer in São Paulo, Brazil" src="assets/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="Eduardo Junior, Full Stack Software Engineer in São Paulo, Brazil" src="assets/header-light.png">
 </picture>
 
 <p align="center">
@@ -24,7 +24,3 @@ Today I work on internal tools, integrations between security platforms, and log
 </p>
 
 <br>
-
-**[Portfolio](https://eduardojunior.vercel.app)**: Next.js, React and TypeScript, in English and Portuguese. Shows how the systems I work on are layered and what happens when a part fails.
-
-**[Tsurei](https://github.com/dudujunior12/tsurei)**: Manga library web app built with Django: accounts, uploads, a chapter reader, bookmarks and search.
