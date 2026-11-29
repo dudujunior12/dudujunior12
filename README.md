@@ -1,66 +1,35 @@
-<div align="center">
-  <img height="300" src="https://i.pinimg.com/originals/1e/a8/0e/1ea80e7cea0d429146580c7e91c5b944.gif"  />
-</div>
+# Eduardo Junior
 
-###
+**Full Stack Software Engineer** in São Paulo, Brazil.
 
-<div align="center">
-  <a href="https://eduardojunior.vercel.app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=2142d9&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/eduardo-dos-santos-virgilio-junior/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  <a href="mailto:eduardovirgilio12310@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
+I build web applications, REST APIs and integrations with Python, Django and React, plus the async processing, CI/CD and monitoring that keep them running.
 
-###
+[![Portfolio](https://img.shields.io/badge/Portfolio-eduardojunior.vercel.app-2142d9?style=flat-square&logo=vercel&logoColor=white)](https://eduardojunior.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo_Junior-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-dos-santos-virgilio-junior/)
+[![Email](https://img.shields.io/badge/Email-eduardovirgilio12310%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:eduardovirgilio12310@gmail.com)
 
-<h1 align="center">hey there 👋</h1>
+### What I work on
 
-###
+- Integrations between security platforms and internal systems
+- Background processing with queues and workers
+- Internal tools and operational dashboards
+- Logging and monitoring infrastructure
 
-<h3 align="left">👩‍💻  About Me</h3>
+### Stack
 
-###
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,react,ts,tailwind,postgres,redis,rabbitmq,docker,kubernetes,githubactions,linux,grafana,prometheus&perline=15" alt="Python, Django, FastAPI, React, TypeScript, Tailwind CSS, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, GitHub Actions, Linux, Grafana, Prometheus" />
+</p>
 
-<p align="left">Backend engineer focused on building scalable systems, APIs, and observability platforms using Python and modern backend ecosystems.<br><br>I enjoy working with distributed systems, automation, and infrastructure design, especially in environments where reliability and performance matter.<br><br>- 🔭 I’m currently working on backend systems, APIs, and observability solutions<br>- ⚙️ I build automation pipelines and distributed services using Python, Django, and FastAPI<br>- 🧠 I’m interested in system design, scalability, and cloud-native architectures<br>- 🚀 I like improving performance, reliability, and developer experience in backend systems</p>
+| Layer | Tools |
+| --- | --- |
+| Interface | React, TypeScript, Tailwind CSS |
+| API | Python, Django, Django REST Framework, FastAPI |
+| Async | Celery, RabbitMQ, Redis |
+| Data | PostgreSQL, MySQL, MariaDB, Redis |
+| Infrastructure | Docker, Kubernetes, GitHub Actions, Linux, Prometheus, Grafana, OpenSearch, Zabbix |
 
-###
+### Featured
 
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dudujunior12&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
+- **[Portfolio](https://eduardojunior.vercel.app)**: my site, built with Next.js, React, TypeScript and Tailwind CSS, in English and Portuguese.
+- **[Tsurei](https://github.com/dudujunior12/tsurei)**: a manga library web app built with Django as my CS50W final project.
